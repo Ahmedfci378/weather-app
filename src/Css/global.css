@@ -1,0 +1,8 @@
+@font-face {
+    font-family: Arabic;
+    src: url("/Fonts/Arabic/IBMPlexSansArabic-Bold.ttf");
+    
+}
+body{
+    font-family: Arabic;
+}

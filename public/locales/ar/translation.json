@@ -1,0 +1,14 @@
+{
+  "Egypt":"مصر",
+  "min":"الصغرى",
+  "max":"الكبرى",
+  "clear sky":"سماء صافيه",
+  "few clouds ":"سحب بسيطه",
+  "scattered clouds ":"غيوم متفرقة ",
+  "broken clouds": "غيوم متقطعة",
+  "shower rain":"مطر غزير",
+  "rain":"مطر",
+  "thunderstorm":"عاصفة رعدية",
+  "snow":"جليد",
+  "mist":"شَبُّورَة"
+}
